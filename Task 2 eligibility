@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+    char pakistani;
+
+    cout << "Enter age: ";
+    cin >> age;
+    cout << "Are you Pakistani? (y/n): ";
+    cin >> pakistani;
+
+    if (age >= 18 && (pakistani == 'y' || pakistani == 'Y'))
+        cout << "Eligible to Vote";
+    else
+        cout << "Not Eligible to Vote";
+
+    return 0;
+}
